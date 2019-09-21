@@ -72,4 +72,4 @@ There are 4 additional tools in this pipeline tab:
 6.	In order to apply “*Mutations*”, “*Alignment*” should have run previously, using the corresponding “*AA or Nt*” option. The Mutation table is computed based on the grouped alignment table.
 7.	In order to apply “*Mutations*” using the “*Select top N clonotypes*” or the “*Select clonotypes separately*” option, “Clonotypes computation” should have previously run.
 8.	In order to apply “*Logo*” using the “*Select top N clonotypes*” option, “*Clonotypes computation*” should have run previously.
-9.      Ιn order to run the “*Shared Clonotype computation” and the “Repertoire comparison” steps, the user must have loaded more than one datasets.
+9.	Ιn order to run the “*Shared Clonotype computation” and the “Repertoire comparison” steps, the user must have loaded more than one datasets.
